@@ -1,0 +1,12 @@
+.{
+    .name = .zig_latex2qmd,
+    .version = "0.15.2",
+    .dependencies = .{
+        .nclip2_lib = .{
+            .url = "https://codeberg.org/nocturne-os/nclip2-lib/archive/main.tar.gz",
+            .hash = "nclip2_lib-0.1.0-98spZ56BAgC30oH32BfjZlO71A37MleKqZN94zPxwhy7",
+        },
+    },
+    .paths = .{""},
+    .fingerprint = 0xb1e3c56b9ecd0a9b,
+}
